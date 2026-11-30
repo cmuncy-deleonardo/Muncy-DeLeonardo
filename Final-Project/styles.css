@@ -51,14 +51,12 @@ nav ul {
   gap: 1rem;
   justify-content: space-evenly;
   width: 100%;
-} 
-  nav ul {
-    border: 5px solid rgb(102, 100, 104);
-    border-radius: 8px;
-    padding-inline: 0;
-    padding: 1rem;
+  box-sizing: border-box;
+  border: 5px solid rgb(102, 100, 104);
+  border-radius: 8px;
+  background-color: rgb(102, 100, 104);
+  padding: 1rem 0; 
   }
-  
  nav li {
     background-color: rgb(102, 100, 104);
     list-style: none;
