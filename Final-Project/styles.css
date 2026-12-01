@@ -3,21 +3,16 @@ body {
 }
 h1 {
   color: rgb(102, 100, 104);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 48px;
+  text-align: center;
+  text-shadow: 3px 3px 0px #ffd6d6; 
 }
 p {
   color: rgba(102, 100, 104);
 }
-h1 {
-  font-family: Georgia, serif;
-}
 body {
   font-family: Georgia, sans-serif;
-}
-h1  {
-  font-size: 48px;
-}
-h1 {
-  text-align: center;
 }
 h2 {
   color: rgb(102, 100, 104);
