@@ -12,13 +12,11 @@ p {
   color: rgba(102, 100, 104);
 }
 body {
-  font-family: Georgia, sans-serif;
+  font-family: 'DM Sans', sans-serif;
 }
 h2 {
   color: rgb(102, 100, 104);
-}
-h2 {
-  font-family: Georgia, serif;
+  font-family: 'DM Sans', sans-serif; 
 }
 ul {
   color: rgba(102, 100, 104);
