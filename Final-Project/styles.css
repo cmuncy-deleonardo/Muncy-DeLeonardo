@@ -66,9 +66,14 @@ nav ul {
 nav li a {
   color: white;
 }
-
 .header-container {
   display: flex;
   align-items: center;
   gap: 20px;
 }
+.header-text h1 {
+  text-align: left;
+  margin-bottom: 0.25rem; 
+}
+.header-text p {
+  margin-top: 0;
