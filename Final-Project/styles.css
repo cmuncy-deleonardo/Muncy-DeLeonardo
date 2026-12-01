@@ -58,11 +58,17 @@ nav ul {
   padding: 1rem 0; 
   }
  nav li {
-    background-color: rgb(102, 100, 104);
-    list-style: none;
-    padding: .5rem;
-    
-    a {
-      color: white;
-    }
-  }
+  background-color: rgb(102, 100, 104);
+  list-style: none;
+  padding: .5rem;
+}
+
+nav li a {
+  color: white;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
