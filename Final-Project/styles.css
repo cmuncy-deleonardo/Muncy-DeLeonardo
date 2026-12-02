@@ -168,6 +168,7 @@ footer {
 }
 .dog-container img {
   filter:grayscale(100%);
+  filter: brightness(150%); 
   width: 200px;
   height: 200px;
   object-fit: cover;
