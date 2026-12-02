@@ -72,6 +72,11 @@ nav ul {
 
 nav li a {
   color: white;
+  text-decoration: none;
+  transition: text-shadow 0.2s ease; 
+}
+nav li a:hover {
+  text-shadow: 2px 2px 0px #ffd6d6;
 }
 .header-container {
   display: flex;
