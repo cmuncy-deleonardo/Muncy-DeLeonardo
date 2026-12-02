@@ -44,6 +44,9 @@ ul {
   border-radius: 8px;
   gap: 1rem;
 }
+.about-section a {
+  color:rgba(50, 49, 51, 0.911)
+}
 .profile-pic {
   width: 200px;
   height: 200px;
