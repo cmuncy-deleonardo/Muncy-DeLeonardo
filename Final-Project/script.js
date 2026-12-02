@@ -26,7 +26,7 @@ if (contactForm) {
       contactForm.appendChild(statusMessage);
     }
 
-    statusMessage.textContent = `Thank you, ${name}! Your message has been received.`;
+    statusMessage.textContent = `Thank you for your message ${name}!. I will be in touch soon!`;
 
     contactForm.reset();
   });
