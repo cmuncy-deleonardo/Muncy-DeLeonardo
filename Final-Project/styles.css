@@ -165,7 +165,6 @@ footer {
   background-color: #f8faf8;
   padding: 16px;
   border-radius: 12px;
-  border: 1px dashed #a3b18a;
 }
 .dog-container img {
   max-width: 100%;
@@ -173,10 +172,4 @@ footer {
   border-radius: 10px;
   display: block;
   margin: 0 auto 10px auto;
-}
-
-.dog-caption {
-  font-size: 0.9rem;
-  color: #588157;
-  font-weight: 600;
 }
