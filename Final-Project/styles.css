@@ -1,5 +1,8 @@
 body {
   background-color: rgba(248, 237, 229, 0.945);
+  max-width: 850px; 
+  margin: 0 auto;         
+  padding: 2rem 1.5rem
 }
 h1 {
   color: rgb(102, 100, 104);
@@ -29,8 +32,9 @@ ul {
 .about-section {
   background: #fff3f3;
   color: aliceblue;
-  padding: 1rem 0; 
+  padding: 1.5rem 2.5rem; 
   width: 100%;
+  box-sizing: border-box;
   border-radius: 8px;
   gap: 1rem;
 }
