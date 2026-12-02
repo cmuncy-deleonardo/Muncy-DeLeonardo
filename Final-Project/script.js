@@ -26,7 +26,8 @@ if (contactForm) {
       contactForm.appendChild(statusMessage);
     }
 
-    statusMessage.textContent = `Thank you for your message ${name}!. I will be in touch soon!`;
+    statusMessage.textContent = `Thank you for your message ${name}! I will be in touch soon!`;
+    statusMessage.style.display = "block";
 
     contactForm.reset();
   });
