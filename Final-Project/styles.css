@@ -67,3 +67,10 @@ nav li a {
 .header-text p {
   margin-top: 0;
 }
+footer {
+  text-align: center;
+  margin-top: 2rem;
+  border: 2px solid #fff3f3;
+  font-size: 0.9rem;
+  color: rgb(102, 100, 104);
+}
