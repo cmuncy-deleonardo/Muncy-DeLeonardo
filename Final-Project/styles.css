@@ -40,11 +40,11 @@ ul {
 }
 .about-section {
   background: #fff3f3;
-  color: rgb(102, 100, 104);
-  padding: 1.5rem 2.5rem; 
-  width: 100%;
-  box-sizing: border-box;
-  border-radius: 8px;
+  border: 1px solid #ffd6d6;
+  box-shadow: 0 4px 12px rgba(102, 100, 104, 0.06);
+  margin-bottom: 1.5rem;
+  padding: 1.75rem 2.25rem;
+  border-radius: 10px;
 }
 .about-section a {
   color: rgba(50, 49, 51, 0.911);
