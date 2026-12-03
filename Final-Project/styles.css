@@ -47,7 +47,19 @@ ul {
   border-radius: 8px;
 }
 .about-section a {
-  color:rgba(50, 49, 51, 0.911);
+  color: rgba(50, 49, 51, 0.911);
+  text-decoration: underline;
+  text-decoration-color: #ffd6d6;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  border-radius: 4px;
+  padding: 0 3px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.about-section a:hover,
+.about-section a:focus-visible {
+  background-color: #ffd6d6;
+  color: rgb(50, 49, 51);
 }
 .profile-pic {
   width: 200px;
