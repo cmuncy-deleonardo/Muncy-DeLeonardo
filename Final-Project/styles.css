@@ -147,7 +147,6 @@ footer {
   outline: none;
   border-color: rgb(102, 100, 104);
 }
-
 .submit-btn {
   align-self: flex-start;
   font-family: 'DM Sans', sans-serif;
@@ -161,11 +160,9 @@ footer {
   cursor: pointer;
   transition: text-shadow 0.2s ease;
 }
-
 .submit-btn:hover {
   text-shadow: 2px 2px 0px #ffd6d6;
 }
-
 .form-status {
   display: none;
   margin-top: 1rem;
@@ -184,6 +181,12 @@ footer {
   border: 4px solid #ffd6d6;
   display: block;
   margin: 0 auto 0.75rem auto;
+}
+.job + .job,
+.degree + .degree {
+  border-top: 1px solid #ffd6d6;
+  padding-top: 1.25rem;
+  margin-top: 1.25rem;
 }
 @media (max-width: 650px) {
   body {
