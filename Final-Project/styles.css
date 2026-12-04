@@ -82,11 +82,11 @@ nav ul {
   border: 5px solid rgb(102, 100, 104);
   border-radius: 8px;
   background-color: rgb(102, 100, 104);
-  padding: 1rem 0; 
+  padding: .25rem 0; 
   }
  nav li {
   list-style: none;
-  padding: .5rem;
+  padding: .25rem;
 }
 nav li a {
   color: rgb(255, 255, 255);
