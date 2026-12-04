@@ -94,7 +94,7 @@ nav li a {
   transition: text-shadow 0.2s ease; 
 }
 nav li a:hover {
-  text-shadow: 2px 2px 0px #ffd6d6;
+  text-shadow: 1px 1px 0px #ffd6d6;
 }
 .header-container {
   display: flex;
@@ -165,7 +165,7 @@ footer {
   transition: text-shadow 0.2s ease;
 }
 .submit-btn:hover {
-  text-shadow: 2px 2px 0px #ffd6d6;
+  text-shadow: 1px 1px 0px #ffd6d6;
 }
 .form-status {
   display: none;
